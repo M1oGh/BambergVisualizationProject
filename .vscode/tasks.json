@@ -1,0 +1,284 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Backend: FastAPI",
+            "type": "shell",
+            "command": "${workspaceFolder}/henri-minigames/.venv/Scripts/python.exe",
+            "args": [
+                "-m",
+                "uvicorn",
+                "main:app",
+                "--reload",
+                "--port",
+                "8000"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}/henri-minigames/backend"
+            },
+            "isBackground": true,
+            "problemMatcher": [],
+            "presentation": {
+                "panel": "dedicated",
+                "group": "run-all"
+            }
+        },
+        {
+            "label": "Hub: Streamlit",
+            "type": "shell",
+            "command": "streamlit",
+            "args": [
+                "run",
+                "simple_hub.py",
+                "--server.port",
+                "8501",
+                "--server.headless",
+                "true"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}/henri-minigames/hub"
+            },
+            "isBackground": true,
+            "problemMatcher": [],
+            "presentation": {
+                "panel": "dedicated",
+                "group": "run-all",
+                "reveal": "silent"
+            }
+        },
+        {
+            "label": "Marcel Games: Streamlit",
+            "type": "shell",
+            "command": "streamlit",
+            "args": [
+                "run",
+                "backend/app.py",
+                "--server.port",
+                "8502",
+                "--server.headless",
+                "true"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}/marcel-minigames"
+            },
+            "isBackground": true,
+            "problemMatcher": [],
+            "presentation": {
+                "panel": "dedicated",
+                "group": "run-all",
+                "reveal": "silent"
+            }
+        },
+        {
+            "label": "Marvin Bambergle: Streamlit",
+            "type": "shell",
+            "command": "${workspaceFolder}/.venv/Scripts/python.exe",
+            "args": [
+                "-m",
+                "streamlit",
+                "run",
+                "Bambergle.py",
+                "--server.port",
+                "8504",
+                "--server.headless",
+                "true"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}/marvin-minigames"
+            },
+            "isBackground": true,
+            "problemMatcher": [],
+            "presentation": {
+                "panel": "dedicated",
+                "group": "run-all",
+                "reveal": "silent"
+            }
+        },
+        {
+            "label": "Marvin Which Is Higher: Streamlit",
+            "type": "shell",
+            "command": "${workspaceFolder}/.venv/Scripts/python.exe",
+            "args": [
+                "-m",
+                "streamlit",
+                "run",
+                "WhichIsHigher.py",
+                "--server.port",
+                "8505",
+                "--server.headless",
+                "true"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}/marvin-minigames"
+            },
+            "isBackground": true,
+            "problemMatcher": [],
+            "presentation": {
+                "panel": "dedicated",
+                "group": "run-all",
+                "reveal": "silent"
+            }
+        },
+        {
+            "label": "Login: Streamlit",
+            "type": "shell",
+            "command": "streamlit",
+            "args": [
+                "run",
+                "login.py",
+                "--server.port",
+                "8503",
+                "--server.headless",
+                "true"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}/henri-minigames/hub"
+            },
+            "isBackground": true,
+            "problemMatcher": [],
+            "presentation": {
+                "panel": "dedicated",
+                "group": "run-all",
+                "reveal": "silent"
+            }
+        },
+        {
+            "label": "Game 1: Static Server",
+            "type": "shell",
+            "command": "${workspaceFolder}/henri-minigames/.venv/Scripts/python.exe",
+            "args": [
+                "-m",
+                "http.server",
+                "5500"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}/henri-minigames"
+            },
+            "isBackground": true,
+            "problemMatcher": [],
+            "presentation": {
+                "panel": "dedicated",
+                "group": "run-all",
+                "reveal": "silent"
+            }
+        },
+        {
+            "label": "Game 1: TS Watch",
+            "type": "shell",
+            "command": "npm",
+            "args": [
+                "run",
+                "watch"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}/henri-minigames/game-1-solo"
+            },
+            "isBackground": true,
+            "problemMatcher": [],
+            "presentation": {
+                "panel": "dedicated",
+                "group": "run-all",
+                "reveal": "silent"
+            }
+        },
+        {
+            "label": "Game 1: CSS Watch",
+            "type": "shell",
+            "command": "npm",
+            "args": [
+                "run",
+                "css:watch"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}/henri-minigames/game-1-solo"
+            },
+            "isBackground": true,
+            "problemMatcher": [],
+            "presentation": {
+                "panel": "dedicated",
+                "group": "run-all",
+                "reveal": "silent"
+            }
+        },
+        {
+            "label": "Game 3: Static Server",
+            "type": "shell",
+            "command": "${workspaceFolder}/henri-minigames/.venv/Scripts/python.exe",
+            "args": [
+                "-m",
+                "http.server",
+                "8124"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}/henri-minigames/game-3-ai-assisted"
+            },
+            "isBackground": true,
+            "problemMatcher": [],
+            "presentation": {
+                "panel": "dedicated",
+                "group": "run-all",
+                "reveal": "silent"
+            }
+        },
+        {
+            "label": "Game 3: TS Watch",
+            "type": "shell",
+            "command": "npm",
+            "args": [
+                "run",
+                "watch"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}/henri-minigames/game-3-ai-assisted"
+            },
+            "isBackground": true,
+            "problemMatcher": [],
+            "presentation": {
+                "panel": "dedicated",
+                "group": "run-all",
+                "reveal": "silent"
+            }
+        },
+        {
+            "label": "Open Login (when everything is up)",
+            "type": "process",
+            "command": "powershell.exe",
+            "args": [
+                "-NoProfile",
+                "-ExecutionPolicy",
+                "Bypass",
+                "-File",
+                "${workspaceFolder}/henri-minigames/.vscode/open-login.ps1"
+            ],
+            "problemMatcher": [],
+            "presentation": {
+                "panel": "dedicated",
+                "group": "run-all",
+                "reveal": "silent"
+            }
+        },
+        {
+            "label": "Run All",
+            "dependsOn": [
+                "Backend: FastAPI",
+                "Hub: Streamlit",
+                "Marcel Games: Streamlit",
+                "Marvin Bambergle: Streamlit",
+                "Marvin Which Is Higher: Streamlit",
+                "Login: Streamlit",
+                "Game 1: Static Server",
+                "Game 1: TS Watch",
+                "Game 1: CSS Watch",
+                "Game 3: Static Server",
+                "Game 3: TS Watch",
+                "Open Login (when everything is up)"
+            ],
+            "dependsOrder": "parallel",
+            "problemMatcher": [],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        }
+    ]
+}

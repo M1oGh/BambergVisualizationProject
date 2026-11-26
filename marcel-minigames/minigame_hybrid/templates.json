@@ -1,0 +1,80 @@
+[
+  {
+    "id": "01",
+    "area_id": "CRS3035RES100mN2977400E4385600",
+    "name": "Bug",
+    "clues": ["form", "rooms"],
+    "facts": [
+      {"label": "Average rent", "value": "6,57 €/m²"},
+      {"label": "Living space per person", "value": "40,8 m²"}
+    ],
+    "claims": [
+      {"key": "form", "text": "Most homes are in apartment buildings.", "is_lie": false, "truth": "Most homes are in apartment buildings."},
+      {"key": "tenure", "text": "Most households own their home.", "is_lie": true, "truth": "Most households rent."},
+      {"key": "rooms", "text": "Most homes have three rooms or fewer.", "is_lie": false, "truth": "Most homes have three rooms or fewer."},
+      {"key": "space", "text": "People have under 60 m² each.", "is_lie": false, "truth": "People have under 60 m² each."}
+    ]
+  },
+  {
+    "id": "02",
+    "area_id": "CRS3035RES100mN2975800E4384800",
+    "name": "Inselstadt",
+    "clues": ["form", "tenure"],
+    "facts": [
+      {"label": "Average rent", "value": "8,32 €/m²"},
+      {"label": "Living space per person", "value": "52,8 m²"}
+    ],
+    "claims": [
+      {"key": "form", "text": "Most homes are in apartment buildings.", "is_lie": false, "truth": "Most homes are in apartment buildings."},
+      {"key": "tenure", "text": "Most households rent.", "is_lie": false, "truth": "Most households rent."},
+      {"key": "rooms", "text": "Most homes have five rooms or more.", "is_lie": true, "truth": "Most homes have three rooms or fewer."},
+      {"key": "space", "text": "People have under 60 m² each.", "is_lie": false, "truth": "People have under 60 m² each."}
+    ]
+  },
+  {
+    "id": "03",
+    "area_id": "CRS3035RES100mN2973900E4384100",
+    "name": "Gartenstadt",
+    "clues": ["tenure", "rooms"],
+    "facts": [
+      {"label": "Living space per person", "value": "68,5 m²"}
+    ],
+    "claims": [
+      {"key": "form", "text": "Most homes are in apartment buildings.", "is_lie": true, "truth": "Most homes are detached or semi-detached houses."},
+      {"key": "tenure", "text": "Most households own their home.", "is_lie": false, "truth": "Most households own their home."},
+      {"key": "rooms", "text": "Most homes have five rooms or more.", "is_lie": false, "truth": "Most homes have five rooms or more."},
+      {"key": "space", "text": "People have at least 60 m² each.", "is_lie": false, "truth": "People have at least 60 m² each."}
+    ]
+  },
+  {
+    "id": "04",
+    "area_id": "CRS3035RES100mN2976600E4383900",
+    "name": "Hain",
+    "clues": ["form", "rooms"],
+    "facts": [
+      {"label": "Living space per person", "value": "66,1 m²"}
+    ],
+    "claims": [
+      {"key": "form", "text": "Most homes are detached or semi-detached houses.", "is_lie": false, "truth": "Most homes are detached or semi-detached houses."},
+      {"key": "tenure", "text": "Most households own their home.", "is_lie": false, "truth": "Most households own their home."},
+      {"key": "rooms", "text": "Most homes have five rooms or more.", "is_lie": false, "truth": "Most homes have five rooms or more."},
+      {"key": "space", "text": "People have under 60 m² each.", "is_lie": true, "truth": "People have at least 60 m² each."}
+    ]
+  },
+  {
+    "id": "05",
+    "area_id": "CRS3035RES100mN2975400E4386200",
+    "name": "Gärtnerstadt",
+    "clues": ["rooms", "form"],
+    "facts": [
+      {"label": "Average rent", "value": "6,37 €/m²"},
+      {"label": "Living space per person", "value": "50,4 m²"}
+    ],
+    "claims": [
+      {"key": "form", "text": "Most homes are in apartment buildings.", "is_lie": false, "truth": "Most homes are in apartment buildings."},
+      {"key": "tenure", "text": "Most households own their home.", "is_lie": true, "truth": "Most households rent."},
+      {"key": "rooms", "text": "Most homes have three rooms or fewer.", "is_lie": false, "truth": "Most homes have three rooms or fewer."},
+      {"key": "space", "text": "People have under 60 m² each.", "is_lie": false, "truth": "People have under 60 m² each."}
+    ]
+  }
+]

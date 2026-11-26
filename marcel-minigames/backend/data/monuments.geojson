@@ -1,0 +1,1917 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-08-11T13:11:36Z",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "relation/139104",
+        "addr:city": "Bamberg",
+        "addr:country": "DE",
+        "addr:housenumber": "1",
+        "addr:postcode": "96047",
+        "addr:street": "Geyerswörthstraße",
+        "building": "yes",
+        "building:levels": "2",
+        "castle_type": "manor",
+        "disused:amenity": "townhall",
+        "heritage": "4",
+        "heritage:operator": "BLfD",
+        "historic": "yes",
+        "name": "Schloss Geyerswörth",
+        "ref:BLfD": "D-4-61-000-195",
+        "type": "multipolygon",
+        "wheelchair": "limited",
+        "wikidata": "Q1615434",
+        "wikimedia_commons": "Category:Residenzschloss Geyerswörth",
+        "wikipedia": "de:Residenzschloss Geyerswörth"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.887681,
+              49.8913945
+            ],
+            [
+              10.8874449,
+              49.8912434
+            ],
+            [
+              10.8878088,
+              49.8909261
+            ],
+            [
+              10.8880446,
+              49.8910383
+            ],
+            [
+              10.8880057,
+              49.8910747
+            ],
+            [
+              10.888092,
+              49.8911994
+            ],
+            [
+              10.8885312,
+              49.8910732
+            ],
+            [
+              10.888576,
+              49.8911379
+            ],
+            [
+              10.8883441,
+              49.8912045
+            ],
+            [
+              10.8883437,
+              49.891204
+            ],
+            [
+              10.887681,
+              49.8913945
+            ]
+          ],
+          [
+            [
+              10.8876544,
+              49.8912071
+            ],
+            [
+              10.8877894,
+              49.8912908
+            ],
+            [
+              10.8879766,
+              49.8912355
+            ],
+            [
+              10.8879171,
+              49.8911566
+            ],
+            [
+              10.8878713,
+              49.8910982
+            ],
+            [
+              10.8878813,
+              49.8910951
+            ],
+            [
+              10.8878269,
+              49.891068
+            ],
+            [
+              10.8876544,
+              49.8912071
+            ]
+          ]
+        ]
+      },
+      "id": "relation/139104"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/27009786",
+        "addr:city": "Bamberg",
+        "addr:country": "DE",
+        "addr:housenumber": "1",
+        "addr:postcode": "96047",
+        "addr:street": "Obere Brücke",
+        "amenity": "townhall",
+        "building": "yes",
+        "check_date:opening_hours": "2026-02-20",
+        "heritage": "4",
+        "heritage:operator": "BLfD",
+        "historic": "yes",
+        "layer": "1",
+        "name": "Altes Rathaus",
+        "name:en": "Old City Hall",
+        "name:ru": "Старая Ратуша",
+        "opening_hours": "Tu-Su 10:00-16:30",
+        "opening_hours:signed": "no",
+        "ref:BLfD": "D-4-61-000-986",
+        "start_date": "C15",
+        "tourism": "attraction",
+        "wheelchair": "no",
+        "wheelchair:description": "nicht barrierefrei erreichbar, bitte informieren Sie den jeweiligen Sachbearbeiter vorab telefonisch über Ihren Besuch",
+        "wikidata": "Q439335",
+        "wikimedia_commons": "Category:Altes Rathaus (Bamberg)",
+        "wikipedia": "de:Altes Rathaus (Bamberg)"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.8866159,
+              49.8917547
+            ],
+            [
+              10.8868044,
+              49.8914984
+            ],
+            [
+              10.8867993,
+              49.8914967
+            ],
+            [
+              10.886839,
+              49.8914459
+            ],
+            [
+              10.8868682,
+              49.8914087
+            ],
+            [
+              10.8868719,
+              49.8914099
+            ],
+            [
+              10.8869332,
+              49.891341
+            ],
+            [
+              10.8869644,
+              49.8913508
+            ],
+            [
+              10.887022,
+              49.8913688
+            ],
+            [
+              10.8870629,
+              49.8913816
+            ],
+            [
+              10.8870458,
+              49.8914141
+            ],
+            [
+              10.8870207,
+              49.8914583
+            ],
+            [
+              10.8870494,
+              49.8914677
+            ],
+            [
+              10.8870214,
+              49.8915034
+            ],
+            [
+              10.8869805,
+              49.8915556
+            ],
+            [
+              10.8869742,
+              49.8915536
+            ],
+            [
+              10.8867446,
+              49.8918063
+            ],
+            [
+              10.8867284,
+              49.8917998
+            ],
+            [
+              10.8866291,
+              49.89176
+            ],
+            [
+              10.8866159,
+              49.8917547
+            ]
+          ]
+        ]
+      },
+      "id": "way/27009786"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/33562003",
+        "access": "yes",
+        "building": "yes",
+        "charge": "1 EUR",
+        "defensive": "bergfried",
+        "description": "Bergfried",
+        "fee": "yes",
+        "height": "33",
+        "historic": "yes",
+        "man_made": "tower",
+        "step_count": "169",
+        "tower:type": "defensive",
+        "website": "https://www.altenburgverein.de/altenburg/bauteile/bergfried",
+        "wheelchair": "no"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.8689038,
+              49.880515
+            ],
+            [
+              10.8689169,
+              49.8805024
+            ],
+            [
+              10.8689385,
+              49.8804934
+            ],
+            [
+              10.868964,
+              49.8804908
+            ],
+            [
+              10.8689882,
+              49.8804949
+            ],
+            [
+              10.8690068,
+              49.880504
+            ],
+            [
+              10.8690173,
+              49.8805145
+            ],
+            [
+              10.8690225,
+              49.8805321
+            ],
+            [
+              10.869016,
+              49.8805484
+            ],
+            [
+              10.8690013,
+              49.8805606
+            ],
+            [
+              10.8689801,
+              49.8805684
+            ],
+            [
+              10.8689577,
+              49.8805704
+            ],
+            [
+              10.8689353,
+              49.8805669
+            ],
+            [
+              10.8689173,
+              49.880559
+            ],
+            [
+              10.868905,
+              49.8805479
+            ],
+            [
+              10.8688988,
+              49.880531
+            ],
+            [
+              10.8689038,
+              49.880515
+            ]
+          ]
+        ]
+      },
+      "id": "way/33562003"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/37894784",
+        "addr:city": "Bamberg",
+        "addr:country": "DE",
+        "addr:housenumber": "2",
+        "addr:postcode": "96049",
+        "addr:street": "Untere Brücke",
+        "building": "yes",
+        "building:levels": "3",
+        "historic": "yes",
+        "roof:shape": "mansard"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.8863042,
+              49.8919466
+            ],
+            [
+              10.8862226,
+              49.8919037
+            ],
+            [
+              10.8861973,
+              49.8918854
+            ],
+            [
+              10.8862411,
+              49.8918129
+            ],
+            [
+              10.8862584,
+              49.8917842
+            ],
+            [
+              10.8863031,
+              49.8917102
+            ],
+            [
+              10.8863192,
+              49.8917132
+            ],
+            [
+              10.8864125,
+              49.8917304
+            ],
+            [
+              10.8864298,
+              49.8917336
+            ],
+            [
+              10.8864239,
+              49.8917458
+            ],
+            [
+              10.8864219,
+              49.8917498
+            ],
+            [
+              10.8863042,
+              49.8919466
+            ]
+          ]
+        ]
+      },
+      "id": "way/37894784"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/38037947",
+        "addr:city": "Bamberg",
+        "addr:country": "DE",
+        "addr:housenumber": "15",
+        "addr:postcode": "96047",
+        "addr:street": "Am Kanal",
+        "building": "office",
+        "building:levels": "1",
+        "building:material": "sandstone",
+        "description": "Ehemals Kanalmeisterei, Alter Hafen Bamberg Nonnengraben, Ludwig-Donau-Main-Kanal",
+        "heritage": "4",
+        "heritage:operator": "BLfD",
+        "historic": "yes",
+        "ref:BLfD": "D-4-61-000-20",
+        "roof:levels": "1",
+        "roof:shape": "gabled",
+        "wikidata": "Q41426288",
+        "wikimedia_commons": "Category:Am Kanal 15 (Bamberg)"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.889774,
+              49.8906474
+            ],
+            [
+              10.8897782,
+              49.8906358
+            ],
+            [
+              10.8898721,
+              49.8903773
+            ],
+            [
+              10.88988,
+              49.8903556
+            ],
+            [
+              10.8900244,
+              49.8903773
+            ],
+            [
+              10.8899185,
+              49.8906692
+            ],
+            [
+              10.8898496,
+              49.8906588
+            ],
+            [
+              10.889774,
+              49.8906474
+            ]
+          ]
+        ]
+      },
+      "id": "way/38037947"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/38080003",
+        "building": "yes",
+        "building:levels": "2",
+        "historic": "yes",
+        "roof:shape": "gabled"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.8813857,
+              49.8908394
+            ],
+            [
+              10.8813883,
+              49.8907433
+            ],
+            [
+              10.8814169,
+              49.8907434
+            ],
+            [
+              10.8816485,
+              49.890744
+            ],
+            [
+              10.8817478,
+              49.8907443
+            ],
+            [
+              10.8819374,
+              49.8907448
+            ],
+            [
+              10.8818744,
+              49.8908615
+            ],
+            [
+              10.8816649,
+              49.8908421
+            ],
+            [
+              10.8813857,
+              49.8908394
+            ]
+          ]
+        ]
+      },
+      "id": "way/38080003"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/38080004",
+        "building": "yes",
+        "building:levels": "2",
+        "historic": "yes",
+        "roof:shape": "gabled"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.8813857,
+              49.8908394
+            ],
+            [
+              10.8813476,
+              49.8908414
+            ],
+            [
+              10.881246,
+              49.8910605
+            ],
+            [
+              10.8812145,
+              49.8911285
+            ],
+            [
+              10.8810707,
+              49.8910487
+            ],
+            [
+              10.8810854,
+              49.8910162
+            ],
+            [
+              10.8810903,
+              49.8910057
+            ],
+            [
+              10.881164,
+              49.8908468
+            ],
+            [
+              10.8812116,
+              49.890744
+            ],
+            [
+              10.8813883,
+              49.8907433
+            ],
+            [
+              10.8813857,
+              49.8908394
+            ]
+          ]
+        ]
+      },
+      "id": "way/38080004"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/38105145",
+        "building": "yes",
+        "building:levels": "2",
+        "historic": "yes",
+        "roof:orientation": "across",
+        "roof:shape": "gabled",
+        "start_date": "1560"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.8866792,
+              49.8891783
+            ],
+            [
+              10.8867934,
+              49.8891221
+            ],
+            [
+              10.8869102,
+              49.8892174
+            ],
+            [
+              10.8869564,
+              49.8892551
+            ],
+            [
+              10.8868417,
+              49.8893174
+            ],
+            [
+              10.8868099,
+              49.8892932
+            ],
+            [
+              10.8867527,
+              49.8892459
+            ],
+            [
+              10.8866792,
+              49.8891783
+            ]
+          ]
+        ]
+      },
+      "id": "way/38105145"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/38246595",
+        "addr:city": "Bamberg",
+        "addr:country": "DE",
+        "addr:housenumber": "15",
+        "addr:postcode": "96047",
+        "addr:street": "Mühlwörth",
+        "building": "detached",
+        "building:levels": "1",
+        "building:material": "sandstone",
+        "description": "Schleusenwärterhaus, Ludwig-Donau-Main-Kanal",
+        "historic": "yes",
+        "name": "Schleusenwärterhaus 100",
+        "roof:levels": "1",
+        "roof:shape": "gabled",
+        "website": "https://www.ludwig-donau-main-kanal.de/poi/schleuse_100_in_bamberg-27330/",
+        "wikidata": "Q56213687",
+        "wikimedia_commons": "Category:Mühlwörth 15 (Bamberg)",
+        "wikipedia": "de:Schleusenwärterhaus Mühlwörth 15 (Bamberg)"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.8899516,
+              49.8879306
+            ],
+            [
+              10.890118,
+              49.8879205
+            ],
+            [
+              10.8901321,
+              49.8880164
+            ],
+            [
+              10.8899657,
+              49.8880265
+            ],
+            [
+              10.8899516,
+              49.8879306
+            ]
+          ]
+        ]
+      },
+      "id": "way/38246595"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/38480353",
+        "building": "yes",
+        "historic": "yes"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.8777876,
+              49.8947721
+            ],
+            [
+              10.8778007,
+              49.8947638
+            ],
+            [
+              10.8778387,
+              49.8947398
+            ],
+            [
+              10.8778783,
+              49.8947397
+            ],
+            [
+              10.8779132,
+              49.8947626
+            ],
+            [
+              10.8779228,
+              49.8947689
+            ],
+            [
+              10.8779214,
+              49.8947968
+            ],
+            [
+              10.8778786,
+              49.8948239
+            ],
+            [
+              10.8778313,
+              49.894826
+            ],
+            [
+              10.8778178,
+              49.8948171
+            ],
+            [
+              10.8777876,
+              49.8947972
+            ],
+            [
+              10.8777876,
+              49.8947721
+            ]
+          ]
+        ]
+      },
+      "id": "way/38480353"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/38617290",
+        "amenity": "monastery",
+        "building": "yes",
+        "building:levels": "2",
+        "community:gender": "male",
+        "denomination": "roman_catholic",
+        "heritage": "4",
+        "heritage:operator": "BLfD",
+        "historic": "yes",
+        "name": "Karmelitenkloster",
+        "ref:BLfD": "D-4-61-000-453",
+        "religion": "christian",
+        "wikidata": "Q1734048",
+        "wikimedia_commons": "Category:Karmelitenkloster Bamberg",
+        "wikipedia": "de:Karmelitenkloster Bamberg"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.8807674,
+              49.8884256
+            ],
+            [
+              10.8809044,
+              49.8880041
+            ],
+            [
+              10.8810362,
+              49.8880219
+            ],
+            [
+              10.8815958,
+              49.8880973
+            ],
+            [
+              10.8814819,
+              49.8884476
+            ],
+            [
+              10.8815203,
+              49.8884537
+            ],
+            [
+              10.8814936,
+              49.8885235
+            ],
+            [
+              10.8812641,
+              49.8884926
+            ],
+            [
+              10.881352,
+              49.8882222
+            ],
+            [
+              10.8811132,
+              49.88819
+            ],
+            [
+              10.8810254,
+              49.8884604
+            ],
+            [
+              10.8807674,
+              49.8884256
+            ]
+          ]
+        ]
+      },
+      "id": "way/38617290"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/39825566",
+        "addr:city": "Bamberg",
+        "addr:country": "DE",
+        "addr:housenumber": "3",
+        "addr:postcode": "96049",
+        "addr:street": "Bughof",
+        "building": "detached",
+        "building:levels": "2",
+        "building:material": "sandstone",
+        "description": "Schleusenwärterhaus, Ludwig-Donau-Main-Kanal",
+        "historic": "yes",
+        "name": "Schleusenwärterhaus 99",
+        "roof:levels": "1",
+        "roof:shape": "gabled",
+        "start_date": "1845",
+        "website": "https://www.ludwig-donau-main-kanal.de/poi/schleuse_99_in_bug_bei_bamberg-27819/",
+        "wikidata": "Q56213116",
+        "wikimedia_commons": "Category:Schleuse 99 (Ludwig-Donau-Main-Kanal)",
+        "wikipedia": "de:Liste_der_Schleusen_im_Ludwig-Donau-Main-Kanal#099"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.9107235,
+              49.8686118
+            ],
+            [
+              10.9108126,
+              49.8686099
+            ],
+            [
+              10.9108868,
+              49.8686077
+            ],
+            [
+              10.9108932,
+              49.8686925
+            ],
+            [
+              10.9107308,
+              49.8686973
+            ],
+            [
+              10.9107235,
+              49.8686118
+            ]
+          ]
+        ]
+      },
+      "id": "way/39825566"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/145571636",
+        "building": "yes",
+        "historic": "yes"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.8795554,
+              49.8937512
+            ],
+            [
+              10.8796065,
+              49.8937189
+            ],
+            [
+              10.8796461,
+              49.8937188
+            ],
+            [
+              10.8796906,
+              49.893748
+            ],
+            [
+              10.8796892,
+              49.8937759
+            ],
+            [
+              10.8796464,
+              49.893803
+            ],
+            [
+              10.8796134,
+              49.8938045
+            ],
+            [
+              10.8795991,
+              49.8938051
+            ],
+            [
+              10.8795554,
+              49.8937763
+            ],
+            [
+              10.8795554,
+              49.8937512
+            ]
+          ]
+        ]
+      },
+      "id": "way/145571636"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/225893033",
+        "addr:city": "Bamberg",
+        "addr:country": "DE",
+        "addr:housenumber": "27",
+        "addr:postcode": "96047",
+        "addr:street": "An der Spinnerei",
+        "amenity": "cafe",
+        "building": "detached",
+        "building:material": "timber_framing",
+        "contact:email": "info@zeitenundwunder.de",
+        "cuisine": "tea;coffee_shop;cake;salad",
+        "description": "ehemals Schleusenwärterhaus, Ludwig-Donau-Main-Kanal, umgangssprachlich Schleuse \"102\"",
+        "diet:gluten_free": "limited",
+        "diet:vegan": "yes",
+        "diet:vegetarian": "only",
+        "historic": "yes",
+        "level": "0",
+        "name": "Zeiten & Wunder, Schleusenwärterhaus \"102\"",
+        "opening_hours": "Mo-Su 10:00-18:00; Tu off; May-Sep: Fr,Sa 10:00-20:00",
+        "outdoor_seating": "yes",
+        "payment:cash": "yes",
+        "tourism": "attraction",
+        "url": "https://www.ludwig-donau-main-kanal.de/poi/schleusenwaerterhaus_102_im_er-29155/",
+        "website": "https://www.zeitenundwunder.de/startseite/",
+        "wheelchair": "no",
+        "wikimedia_commons": "Category:ERBA Gelände, Wohnhaus (Bamberg)"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.8719024,
+              49.9038924
+            ],
+            [
+              10.8717796,
+              49.9038832
+            ],
+            [
+              10.8717941,
+              49.9038021
+            ],
+            [
+              10.871917,
+              49.9038112
+            ],
+            [
+              10.8719024,
+              49.9038924
+            ]
+          ]
+        ]
+      },
+      "id": "way/225893033"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/326038401",
+        "building": "yes",
+        "historic": "yes"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.8971888,
+              49.904754
+            ],
+            [
+              10.8971134,
+              49.9047212
+            ],
+            [
+              10.8971468,
+              49.9046896
+            ],
+            [
+              10.8972014,
+              49.9046815
+            ],
+            [
+              10.8972462,
+              49.904701
+            ],
+            [
+              10.8971888,
+              49.904754
+            ]
+          ]
+        ]
+      },
+      "id": "way/326038401"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/769085759",
+        "addr:city": "Bamberg",
+        "addr:country": "DE",
+        "addr:housenumber": "8",
+        "addr:postcode": "96049",
+        "addr:street": "Domplatz",
+        "building": "yes",
+        "check_date": "2026-06-16",
+        "fee": "yes",
+        "fee:icom_member": "no",
+        "historic": "yes",
+        "name": "Neue Residenz",
+        "name:ru": "Новая резиденция",
+        "name:zh": "新宮殿",
+        "opening_hours": "Apr-Sep: Mo-Su,PH 09:00-18:00; Oct-Mar: Mo-Su,PH 10:00-16:00",
+        "ref:isil": "DE-MUS-012211",
+        "toilets:wheelchair": "yes",
+        "tourism": "museum",
+        "wheelchair": "limited",
+        "wheelchair:description": "Mobile Rampe auf Anfrage, Aufzug vorhanden",
+        "wikidata": "Q430550",
+        "wikipedia": "de:Neue Residenz (Bamberg)"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.8831695,
+              49.8915878
+            ],
+            [
+              10.8830349,
+              49.8916645
+            ],
+            [
+              10.8827442,
+              49.8918301
+            ],
+            [
+              10.8826816,
+              49.8918657
+            ],
+            [
+              10.8824446,
+              49.8920008
+            ],
+            [
+              10.8823983,
+              49.8920272
+            ],
+            [
+              10.8822309,
+              49.8919205
+            ],
+            [
+              10.882029,
+              49.8917918
+            ],
+            [
+              10.8819291,
+              49.8917285
+            ],
+            [
+              10.8817542,
+              49.8916151
+            ],
+            [
+              10.8810989,
+              49.8917268
+            ],
+            [
+              10.8810639,
+              49.8918767
+            ],
+            [
+              10.8810429,
+              49.8919708
+            ],
+            [
+              10.880991,
+              49.8922039
+            ],
+            [
+              10.8809734,
+              49.8922832
+            ],
+            [
+              10.8807733,
+              49.8922647
+            ],
+            [
+              10.8807755,
+              49.8922549
+            ],
+            [
+              10.8808618,
+              49.8918629
+            ],
+            [
+              10.8809059,
+              49.8916665
+            ],
+            [
+              10.880698,
+              49.8916278
+            ],
+            [
+              10.8805977,
+              49.8916106
+            ],
+            [
+              10.8806161,
+              49.8915652
+            ],
+            [
+              10.8806408,
+              49.8915008
+            ],
+            [
+              10.8811281,
+              49.8915879
+            ],
+            [
+              10.8815107,
+              49.8915214
+            ],
+            [
+              10.8818434,
+              49.8914635
+            ],
+            [
+              10.8820443,
+              49.891583
+            ],
+            [
+              10.8820936,
+              49.8916124
+            ],
+            [
+              10.8821388,
+              49.8916414
+            ],
+            [
+              10.8824091,
+              49.8918143
+            ],
+            [
+              10.8825677,
+              49.8917239
+            ],
+            [
+              10.8826153,
+              49.8916967
+            ],
+            [
+              10.8829142,
+              49.8915262
+            ],
+            [
+              10.8829546,
+              49.8915032
+            ],
+            [
+              10.8830079,
+              49.8914728
+            ],
+            [
+              10.8831541,
+              49.8913855
+            ],
+            [
+              10.883312,
+              49.8915025
+            ],
+            [
+              10.8831695,
+              49.8915878
+            ]
+          ]
+        ]
+      },
+      "id": "way/769085759"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/30966848",
+        "abbr_name": "LDMK",
+        "description": "Schleuse mit Wärterhaus",
+        "historic": "yes",
+        "lock": "yes",
+        "lock_name": "Schleuse 100",
+        "lock_ref": "100",
+        "maxwidth": "4.2",
+        "name": "Ludwig-Donau-Main-Kanal",
+        "operator": "Wasserwirtschaftsamt Kronach",
+        "operator:short": "WWA-KC",
+        "reg_name": "Alter Kanal",
+        "short_name": "Ludwigskanal",
+        "tourism": "yes",
+        "was:usage": "transportation",
+        "waterway": "canal",
+        "website": "https://www.ludwig-donau-main-kanal.de/poi/schleuse_100_in_bamberg-27330/",
+        "width": "4.7",
+        "wikidata": "Q41426098",
+        "wikimedia_commons": "Category:Schleuse 100 (Ludwig-Donau-Main-Kanal)",
+        "wikipedia": "de:Liste_der_Schleusen_im_Ludwig-Donau-Main-Kanal#100"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.8902444,
+            49.8878004
+          ],
+          [
+            10.8902863,
+            49.8881093
+          ]
+        ]
+      },
+      "id": "way/30966848"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/30966856",
+        "abbr_name": "LDMK",
+        "boat": "yes",
+        "historic": "yes",
+        "maxwidth": "4.2",
+        "name": "Ludwig-Donau-Main-Kanal",
+        "note": "Schleusenmund",
+        "operator": "Wasserwirtschaftsamt Kronach",
+        "operator:short": "WWA-KC",
+        "reg_name": "Alter Kanal",
+        "short_name": "Ludwigskanal",
+        "was:usage": "transportation",
+        "waterway": "canal",
+        "website": "https://www.ludwig-donau-main-kanal.de/",
+        "whitewater:section_grade": "0",
+        "wikidata": "Q55176913",
+        "wikimedia_commons": "Category:Abschnitt des Ludwig-Donau-Main-Kanals (D-4-61-000-592)",
+        "wikipedia": "de:Ludwig-Donau-Main-Kanal"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.8902044,
+            49.8871583
+          ],
+          [
+            10.8901866,
+            49.8874214
+          ],
+          [
+            10.890203,
+            49.887529
+          ],
+          [
+            10.8902406,
+            49.8877756
+          ],
+          [
+            10.8902444,
+            49.8878004
+          ]
+        ]
+      },
+      "id": "way/30966856"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/45443009",
+        "description": "(Inoffizielle) Schleuse, Ludwig-Donau-Main-Kanal, umgangssprachlich Schleuse \"101\"",
+        "historic": "yes",
+        "lock": "yes",
+        "lock_name": "Schleuse \"101\" Gaustadt",
+        "lock_ref": "101",
+        "name": "Linker Regnitzarm",
+        "source": "LANDSAT",
+        "waterway": "river",
+        "website": "https://www.ludwig-donau-main-kanal.de/poi/schleuse_101_gaustadt_am_erba-29151/"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.8699162,
+            49.9012556
+          ],
+          [
+            10.8691407,
+            49.9016836
+          ]
+        ]
+      },
+      "id": "way/45443009"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/566660076",
+        "abbr_name": "LDMK",
+        "demolished:waterway": "canal",
+        "historic": "yes",
+        "name": "Ludwig-Donau-Main-Kanal",
+        "note": "südlicher Kanaldamm noch vorhanden",
+        "reg_name": "Alter Kanal",
+        "short_name": "Ludwigskanal",
+        "start_date": "1845",
+        "website": "https://www.ludwig-donau-main-kanal.de/",
+        "wikidata": "Q55176755",
+        "wikimedia_commons": "Category:Erdbauten des Ludwig-Donau-Main-Kanals (D-4-6131-1097)",
+        "wikipedia": "de:Ludwig-Donau-Main-Kanal"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.9155576,
+            49.868211
+          ],
+          [
+            10.9143375,
+            49.8683548
+          ],
+          [
+            10.9115864,
+            49.8684646
+          ]
+        ]
+      },
+      "id": "way/566660076"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/567537182",
+        "abbr_name": "LDMK",
+        "historic": "yes",
+        "image": "File:Ludwig-Donau-Main-Kanal-Bug-261632.jpg",
+        "name": "Ludwig-Donau-Main-Kanal",
+        "operator": "Wasserwirtschaftsamt Kronach",
+        "operator:short": "WWA-KC",
+        "reg_name": "Alter Kanal",
+        "short_name": "Ludwigskanal",
+        "start_date": "1845",
+        "was:usage": "transportation",
+        "waterway": "canal",
+        "website": "https://www.ludwig-donau-main-kanal.de/",
+        "wikidata": "Q55176674",
+        "wikimedia_commons": "Category:Abschnitt des Ludwig-Donau-Main-Kanals (D-4-61-000-1520)",
+        "wikipedia": "de:Ludwig-Donau-Main-Kanal"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.9101669,
+            49.8685145
+          ],
+          [
+            10.9089441,
+            49.868568
+          ]
+        ]
+      },
+      "id": "way/567537182"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1332871829",
+        "abbr_name": "LDMK",
+        "description": "Garage, ehemals Schleuse",
+        "historic": "yes",
+        "layer": "-2",
+        "lock": "yes",
+        "lock_name": "Schleuse 99",
+        "lock_ref": "99",
+        "name": "Ludwig-Donau-Main-Kanal",
+        "reg_name": "Alter Kanal",
+        "short_name": "Ludwigskanal",
+        "start_date": "1845",
+        "was:waterway": "canal",
+        "website": "https://www.ludwig-donau-main-kanal.de/poi/schleuse_99_in_bug_bei_bamberg-27819/",
+        "wheelchair": "no",
+        "wikidata": "Q41427416",
+        "wikimedia_commons": "Category:Schleuse 99 (Ludwig-Donau-Main-Kanal)",
+        "wikipedia": "de:Liste_der_Schleusen_im_Ludwig-Donau-Main-Kanal#099"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.9110616,
+            49.8684851
+          ],
+          [
+            10.910929,
+            49.8684895
+          ]
+        ]
+      },
+      "id": "way/1332871829"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1333308607",
+        "abbr_name": "LDMK",
+        "demolished:waterway": "canal",
+        "historic": "yes",
+        "name": "Ludwig-Donau-Main-Kanal",
+        "reg_name": "Alter Kanal",
+        "short_name": "Ludwigskanal",
+        "website": "https://www.ludwig-donau-main-kanal.de/",
+        "wikidata": "Q55176755",
+        "wikimedia_commons": "Category:Erdbauten des Ludwig-Donau-Main-Kanals (D-4-6131-1097)",
+        "wikipedia": "de:Ludwig-Donau-Main-Kanal"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.9111905,
+            49.8684803
+          ],
+          [
+            10.9110616,
+            49.8684851
+          ]
+        ]
+      },
+      "id": "way/1333308607"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1337360332",
+        "abbr_name": "LDMK",
+        "historic": "yes",
+        "maxwidth": "4.2",
+        "name": "Ludwig-Donau-Main-Kanal",
+        "note": "Schleusenmund",
+        "operator": "Wasserwirtschaftsamt Kronach",
+        "operator:short": "WWA-KC",
+        "reg_name": "Alter Kanal",
+        "short_name": "Ludwigskanal",
+        "was:usage": "transportation",
+        "waterway": "canal",
+        "website": "https://www.ludwig-donau-main-kanal.de/",
+        "whitewater:section_grade": "0",
+        "wikidata": "Q55176913",
+        "wikimedia_commons": "Category:Abschnitt des Ludwig-Donau-Main-Kanals (D-4-61-000-592)",
+        "wikipedia": "de:Ludwig-Donau-Main-Kanal"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.8902863,
+            49.8881093
+          ],
+          [
+            10.8902948,
+            49.8881518
+          ],
+          [
+            10.8903,
+            49.8881787
+          ]
+        ]
+      },
+      "id": "way/1337360332"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1352294745",
+        "culvert": "box",
+        "description": "Bacheinleitung, Ludwig-Donau-Main-Kanal",
+        "historic": "yes",
+        "layer": "-1",
+        "note": "unklar woher, vermutlich von way 38246600",
+        "tunnel": "culvert",
+        "tunnel:material": "sandstone",
+        "waterway": "ditch",
+        "wikidata": "Q97142466",
+        "wikimedia_commons": "Category:Kanaleinleitung bei der Schleuse 100 (Ludwig-Donau-Main-Kanal)"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.8900667,
+            49.8885113
+          ],
+          [
+            10.890142,
+            49.888525
+          ]
+        ]
+      },
+      "id": "way/1352294745"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/771350970",
+        "crane:type": "floor-mounted_crane",
+        "description": "Kran, Alter Hafen Bamberg Nonnengraben, Ludwig-Donau-Main-Kanal",
+        "disused": "yes",
+        "engineer": "Johann Wilhelm Spaeth",
+        "engineer:wikidata": "Q1696619",
+        "engineer:wikipedia": "de:Johann Wilhelm Spaeth",
+        "historic": "yes",
+        "man_made": "crane",
+        "manufacturer": "Späth Eisengießerei Nürnberg / Dutzendteich",
+        "material": "metal",
+        "noname": "yes",
+        "note": "derzeit (2020/02) teilweise abgebaut",
+        "source": "Liste der Anlegestellen am Ludwig-Donau-Main-Kanal",
+        "wikidata": "Q63021589",
+        "wikimedia_commons": "Category:Nördlicher Kran Anlände (Bamberg)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.889665,
+          49.8905135
+        ]
+      },
+      "id": "node/771350970"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/771351094",
+        "crane:type": "floor-mounted_crane",
+        "description": "Kran, Alter Hafen Bamberg Nonnengraben, Ludwig-Donau-Main-Kanal",
+        "disused": "yes",
+        "engineer": "Johann Wilhelm Spaeth",
+        "engineer:wikidata": "Q1696619",
+        "engineer:wikipedia": "de:Johann Wilhelm Spaeth",
+        "historic": "yes",
+        "man_made": "crane",
+        "manufacturer": "Späth Eisengießerei Nürnberg / Dutzendteich",
+        "material": "metal",
+        "noname": "yes",
+        "source": "Liste der Anlegestellen am Ludwig-Donau-Main-Kanal",
+        "wikidata": "Q55176985",
+        "wikimedia_commons": "Category:Südlicher Kran Anlände (Bamberg)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.8898788,
+          49.8899834
+        ]
+      },
+      "id": "node/771351094"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/881245118",
+        "historic": "yes",
+        "image": "https://commons.wikimedia.org/wiki/File%3ABamberg_Wasserturm-1.jpg",
+        "man_made": "water_tower"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.8797933,
+          49.9038238
+        ]
+      },
+      "id": "node/881245118"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1385129096",
+        "amenity": "fountain",
+        "heritage": "4",
+        "heritage:operator": "BLfD",
+        "historic": "yes",
+        "ref:BLfD": "D-4-61-000-454",
+        "start_date": "1827",
+        "wikidata": "Q41426865",
+        "wikimedia_commons": "Category:Brunnen am Karmelitenplatz (Bamberg)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.882149,
+          49.8885334
+        ]
+      },
+      "id": "node/1385129096"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1388321201",
+        "amenity": "fountain",
+        "artist_name": "Ferdinand von Miller",
+        "heritage": "4",
+        "heritage:operator": "BLfD",
+        "historic": "yes",
+        "name": "Maximiliansbrunnen",
+        "ref:BLfD": "D-4-61-000-929",
+        "start_date": "1888",
+        "wikidata": "Q1914184",
+        "wikimedia_commons": "Category:Maximiliansbrunnen (Bamberg)",
+        "wikipedia": "de:Maximiliansbrunnen"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.8895614,
+          49.8943195
+        ]
+      },
+      "id": "node/1388321201"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1499624877",
+        "amenity": "fountain",
+        "heritage": "4",
+        "heritage:operator": "BLfD",
+        "historic": "yes",
+        "name": "Gabelmann",
+        "ref:BLfD": "D-4-61-000-216",
+        "start_date": "1566",
+        "wikidata": "Q1488270",
+        "wikimedia_commons": "Category:Gabelmann",
+        "wikipedia": "de:Gabelmann"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.8885463,
+          49.892732
+        ]
+      },
+      "id": "node/1499624877"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4212632561",
+        "amenity": "ferry_terminal",
+        "cargo": "passengers;bicycle",
+        "description": "Fähranleger, ehemals Anlegestelle, Ludwig-Donau-Main-Kanal",
+        "ferry": "yes",
+        "historic": "yes",
+        "name": "Fähranleger Mühlwörth",
+        "public_transport": "station",
+        "wikidata": "Q97142598",
+        "wikimedia_commons": "Category:Fähre Mühlwörth in Bamberg",
+        "wikipedia": "de:Liste_der_Anlegestellen_am_Ludwig-Donau-Main-Kanal#Fähre Mühlwörth"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.8899312,
+          49.8875901
+        ]
+      },
+      "id": "node/4212632561"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5202162556",
+        "amenity": "fountain",
+        "historic": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.8877087,
+          49.8884521
+        ]
+      },
+      "id": "node/5202162556"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7831183447",
+        "amenity": "fountain",
+        "drinking_water": "no",
+        "heritage": "4",
+        "heritage:operator": "BLfD",
+        "historic": "yes",
+        "ref:BLfD": "D-4-61-000-413",
+        "wikidata": "Q41426028",
+        "wikimedia_commons": "Category:Brunnen in der Judenstraße (Bamberg)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.8863513,
+          49.8892395
+        ]
+      },
+      "id": "node/7831183447"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7900245561",
+        "historic": "yes",
+        "man_made": "chimney"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.8973894,
+          49.8990619
+        ]
+      },
+      "id": "node/7900245561"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7969079459",
+        "drinking_water": "no",
+        "historic": "yes",
+        "man_made": "water_well",
+        "pump": "manual",
+        "pump:style": "historic"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.8878385,
+          49.8942595
+        ]
+      },
+      "id": "node/7969079459"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7973460249",
+        "drinking_water": "no",
+        "handle": "lever",
+        "heritage": "4",
+        "heritage:operator": "BLfD",
+        "historic": "yes",
+        "man_made": "water_well",
+        "pump": "manual",
+        "pump:status": "broken",
+        "pump:style": "historic",
+        "ref:BLfD": "D-4-61-000-1119",
+        "wikidata": "Q41427057",
+        "wikimedia_commons": "Category:Oberer Stephansberg 37 (Bamberg)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.886737,
+          49.8856901
+        ]
+      },
+      "id": "node/7973460249"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7978242443",
+        "drinking_water": "no",
+        "drinking_water:legal": "no",
+        "heritage": "4",
+        "heritage:operator": "BLfD",
+        "historic": "yes",
+        "man_made": "water_well",
+        "pump": "manual",
+        "pump:style": "historic",
+        "ref:BLfD": "D-4-61-000-1849",
+        "wikidata": "Q41426974",
+        "wikimedia_commons": "Category:Laurenziplatz, Brunnen (Bamberg)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.8824399,
+          49.8838186
+        ]
+      },
+      "id": "node/7978242443"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12260961193",
+        "description": "Fähr-Anlegestelle, Ludwig-Donau-Main-Kanal",
+        "disused": "yes",
+        "harbour": "yes",
+        "historic": "yes",
+        "name": "Fähre/Lände Bug",
+        "source": "Bing, Wikimedia",
+        "wikidata": "Q97159327",
+        "wikimedia_commons": "Category:Anleger Bughof",
+        "wikipedia": "de:Liste_der_Anlegestellen_am_Ludwig-Donau-Main-Kanal#Fähre_Bug"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.9065364,
+          49.8700095
+        ]
+      },
+      "id": "node/12260961193"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12374167497",
+        "attraction": "historic",
+        "description": "Anlegestelle Bamberg, Ludwig-Donau-Main-Kanal",
+        "disused": "yes",
+        "harbour": "yes",
+        "historic": "yes",
+        "name": "Kanalhafen Nonnengraben",
+        "name:en": "Nonnengraben Canal Harbor",
+        "tourism": "attraction",
+        "website": "https://www.ludwig-donau-main-kanal.de/orte/bamberg/",
+        "wikidata": "Q41426287",
+        "wikimedia_commons": "Category:Am Kanal, Anlände (Bamberg)",
+        "wikipedia": "de:Liste_der_Anlegestellen_am_Ludwig-Donau-Main-Kanal#Bamberg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.889672,
+          49.8903992
+        ]
+      },
+      "id": "node/12374167497"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12376481361",
+        "attraction": "historic",
+        "description": "Anlegestelle Bamberg, Ludwig-Donau-Main-Kanal",
+        "disused": "yes",
+        "harbour": "yes",
+        "historic": "yes",
+        "name": "Kanalhafen Am Kranen",
+        "tourism": "attraction",
+        "website": "https://www.ludwig-donau-main-kanal.de/orte/bamberg/",
+        "wikidata": "Q41426297",
+        "wikimedia_commons": "Category:Am Kranen, Hafenanlage (Bamberg)",
+        "wikipedia": "de:Liste_der_Anlegestellen_am_Ludwig-Donau-Main-Kanal#Bamberg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.8866391,
+          49.8924387
+        ]
+      },
+      "id": "node/12376481361"
+    }
+  ]
+}

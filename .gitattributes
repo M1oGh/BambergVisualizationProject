@@ -1,0 +1,3 @@
+# start scripts must keep their platform line endings, whatever git settings the player has
+*.bat text eol=crlf
+*.sh text eol=lf

@@ -1,0 +1,31 @@
+# Every third-party package imported by any game, the hub or the backend, in one environment:
+#   pip install -r requirements.txt
+# Built from the imports actually found in the .py files. Versions match pyproject.toml (what start.bat / start.sh
+# install through uv).
+# Comments say who imports each package (henri = backend + hub/login, marcel = Marcel's games, marvin = Marvin's games).
+
+# --- backend (henri) ---
+fastapi==0.141.1            # henri backend
+pydantic==2.13.5            # henri backend
+uvicorn==0.52.4             # runs the backend (python -m uvicorn), not imported
+
+# --- Streamlit apps ---
+streamlit==1.63.0           # henri hub/login, marcel, marvin
+requests==2.34.2            # henri hub/login
+streamlit-folium==0.27.4    # marcel, marvin
+streamlit-sortables==0.3.1  # marcel (minigame_raw)
+
+# --- data and maps ---
+pandas==3.0.5               # marcel, marvin
+numpy==2.5.2                # marcel, marvin
+geopandas==1.2.0            # marcel, marvin
+shapely==2.1.2              # henri backend, marcel, marvin (Bambergle)
+pyproj==3.8.0               # marcel
+folium==0.20.0              # marcel, marvin
+branca==0.8.2               # marcel, marvin
+
+# --- charts ---
+altair==6.2.2               # marcel (minigame_raw), marvin
+plotly==7.1.0               # marvin
+
+# Not listed because Streamlit installs them itself: pillow and pyarrow (no .py file imports them).

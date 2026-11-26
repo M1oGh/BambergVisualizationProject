@@ -1,0 +1,22 @@
+{
+  "name": "game-1-solo",
+  "version": "1.0.0",
+  "main": "main.ts",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "css:build": "tailwindcss -i ./stylesheets/tailwind.css -o ./stylesheets/output.css",
+    "css:watch": "tailwindcss -i ./stylesheets/tailwind.css -o ./stylesheets/output.css --watch"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.3",
+    "@types/leaflet": "^1.9.22",
+    "tailwindcss": "^4.3.3",
+    "typescript": "^7.0.2"
+    
+  }
+}

@@ -1,0 +1,8 @@
+[client]
+showErrorDetails = "none"
+toolbarMode = "minimal" # no Deploy button or developer menu for players
+
+[theme]
+backgroundColor = "#f6f1ea"
+primaryColor = "#e87722"
+textColor = "#2b2f36"

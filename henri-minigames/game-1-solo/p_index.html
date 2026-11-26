@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Bamberg Game 1</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="stylesheets/style.css" />
+<link rel="stylesheet" href="stylesheets/output.css" />
+</head>
+<body>
+
+<div class="app">
+  <aside class="sidebar">
+    <header class="sidebar-header">
+      <span class="eyebrow">
+        <button type="button" class="eyebrow-btn" id="home-btn">Hub</button>
+        <span class="eyebrow-path">/ Location Guesser</span>
+      </span>
+      <p id="user-name-txt">--</p> 
+      <h2>Location Guessing Game</h2>
+    </header>
+
+    <button id="start_game" class="btn btn-primary">
+      Start Playing
+    </button>
+
+    <div class="switch-row" id="s-r">
+      <div class="segmented" id="view-toggle" role="group" aria-label="Comparison view">
+        <button type="button" class="segment is-active" id="view-user" data-view="0">Per User</button>
+        <button type="button" class="segment" id="view-location" data-view="1">Per Location</button>
+      </div>
+      <div class="segmented" id="center-toggle" role="group" aria-label="Ellipse center" hidden>
+        <button type="button" class="segment is-active" id="center-mean" data-center="mean">Guess mean</button>
+        <button type="button" class="segment" id="center-location" data-center="location">Real location</button>
+      </div>
+    </div>
+
+    <section id="summary-panel" class="panel" hidden>
+      <h2 class="panel-title">Summary</h2>
+      <div class="summary" id="summary-text"></div>
+    </section>
+
+    <section id="action-panel" class="panel">
+      <h2 class="panel-title">Actions</h2>
+      <button id="draw_btn" class="btn btn-secondary">
+        Draw Point
+      </button>
+    </section>
+
+    <section id="status-panel" class="panel readout">
+      <h2 class="panel-title">Status</h2>
+      <p id="status-text" class="readout-line">Exploring...</p>
+      <p id="loc-name" class="readout-line readout-muted"></p>
+    </section>
+  </aside>
+  <div class="map-wrapper">
+    <div id="map"></div>
+    <div class="map-controls">
+      <button id="reset_bt" class="btn btn-map" title="Reset zoom">Reset zoom</button>
+      <button id="vis-guess-only" class="btn btn-map is-active" aria-pressed="true" title="Only Use Visible Guesses">Only Use Visible Guesses</button>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@turf/turf@7.1.0/turf.min.js"></script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script type="module" src="dist/main.js"></script>
+
+</body>
+</html>

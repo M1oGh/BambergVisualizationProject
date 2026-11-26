@@ -1,0 +1,372 @@
+/* Visual language shared with the hub and game 3: warm paper background, navy ink, orange accent,
+   monospace display type, outlined cards and uppercase letter-spaced buttons. Layout is unchanged. */
+:root {
+  --bg: #f6f1ea;
+  --card: #faf6f0;
+  --card-tint: #e6edf8;
+  --navy: #1d4a8c;
+  --ink: #0f2548;
+  --orange: #e87722;
+  --orange-soft: #fbe9d9;
+  --text: #2b2f36;
+  --text-muted: #5c6270;
+  --line: #d9d2c6;
+  --font-display: "JetBrains Mono", monospace;
+  --font-body: "Source Sans 3", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  height: 100%;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+}
+
+.app {
+  display: flex;
+  height: 100vh;
+}
+
+/* ---------- Map ---------- */
+
+.map-wrapper {
+  position: relative;
+  flex: 1;
+}
+
+#map {
+  height: 100%;
+  width: 100%;
+  background: var(--bg);
+  filter: saturate(0.85) contrast(1.05);
+}
+
+#meta-data {
+  font-family: var(--font-display);
+  font-size: 0.6rem;
+  color: var(--text-muted);
+  margin: 0 0 2px;
+  overflow-wrap: anywhere;
+}
+#user-name-txt {
+  font-family: var(--font-display);
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+/* ---------- Buttons ---------- */
+
+.btn {
+  font-family: var(--font-display);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  border-radius: 12px;
+  border: 2px solid var(--navy);
+  background: var(--card);
+  color: var(--navy);
+  padding: 12px 18px;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease, transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+.btn:hover {
+  background: var(--card-tint);
+}
+
+.btn:active {
+  transform: translateY(2px);
+}
+
+.btn:focus-visible {
+  outline: 2px solid var(--orange);
+  outline-offset: 2px;
+}
+
+/* Reset-zoom button on the map, right beside Leaflet's +/- control */
+.btn-icon {
+  position: absolute;
+  top: 10px;
+  left: 56px;
+  z-index: 1000;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  font-size: 0.65rem;
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.25);
+}
+
+
+/* solid orange call-to-action with the offset "shadow plate" */
+.btn-primary {
+  width: 100%;
+  background: var(--orange);
+  border-color: var(--orange);
+  color: #fff;
+  font-weight: 700;
+  margin-bottom: 14px;
+  box-shadow: 0 6px 0 var(--orange-soft);
+}
+
+.btn-primary:hover {
+  background: #d56a18;
+  border-color: #d56a18;
+  color: #fff;
+}
+
+.btn-primary:active {
+  box-shadow: 0 3px 0 var(--orange-soft);
+  transform: translateY(3px);
+}
+
+.btn-secondary {
+  width: 100%;
+}
+
+.btn-map {
+  padding: 8px 12px;
+  font-size: 0.65rem;
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.25);
+}
+
+.btn-map.is-active {
+  background: var(--navy);
+  color: #fff;
+}
+
+.map-controls {
+  position: absolute;
+  top: 10px;
+  left: 56px;
+  z-index: 1000;
+  display: flex;
+  gap: 8px;
+}
+
+/* ---------- Sidebar ---------- */
+
+.sidebar {
+  width: 340px;
+  flex-shrink: 0;
+  padding: 28px 24px;
+  overflow-y: auto;
+  box-sizing: border-box;
+  background: var(--bg);
+  border-right: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar-header {
+  margin-bottom: 20px;
+}
+
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-display);
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 10px;
+}
+
+.eyebrow-btn {
+  font: inherit;
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: inherit;
+  color: var(--navy);
+  background: var(--card);
+  border: 2px solid var(--navy);
+  border-radius: 12px;
+  padding: 8px 14px;
+  line-height: 1.4;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.eyebrow-btn:hover {
+  background: var(--card-tint);
+}
+
+.eyebrow-path {
+  line-height: 1;
+}
+
+.sidebar h1,
+.sidebar-header h2 {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  line-height: 1.2;
+  font-weight: 700;
+  margin: 14px 0 0;
+  color: var(--navy);
+}
+
+/* cards with a thick accent bar along the top, as on the hub's game cards */
+.panel {
+  position: relative;
+  overflow: hidden;
+  border: 2px solid var(--line);
+  border-radius: 14px;
+  padding: 20px 18px 16px;
+  margin-top: 8px;
+  margin-bottom: 8px;
+  background: var(--card);
+}
+
+.panel::before {
+  content: "";
+  position: absolute;
+  top: 8px;
+  left: 18px;
+  right: 18px;
+  height: 4px;
+  border-radius: 2px;
+  background: var(--navy);
+}
+
+.panel.readout {
+  background: var(--card-tint);
+  border-color: var(--navy);
+}
+
+.panel-title {
+  font-family: var(--font-display);
+  font-size: 0.7rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--navy);
+  margin: 6px 0 12px 0;
+}
+
+.readout-line {
+  margin: 0 0 6px 0;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.readout-muted {
+  color: var(--ink);
+  font-size: 1.2rem;
+  font-weight: 300;
+}
+
+.readout-line:last-child {
+  margin-bottom: 0;
+}
+
+
+
+/* switch row: holds the segmented controls of the comparison */
+.switch-row {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 4px 0;
+}
+
+/* segmented control: two equally weighted states, exactly one is active */
+.segmented {
+  display: flex;
+  border: 2px solid var(--navy);
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--card);
+}
+
+.segmented[hidden] {
+  display: none;
+}
+
+.segment {
+  flex: 1;
+  padding: 8px 10px;
+  font-family: var(--font-display);
+  font-size: 0.75rem;
+  letter-spacing: 0.04em;
+  color: var(--navy);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.segment + .segment {
+  border-left: 2px solid var(--navy);
+}
+
+.segment:hover:not(.is-active) {
+  background: var(--card-tint);
+}
+
+.segment.is-active {
+  background: var(--navy);
+  color: #fff;
+  cursor: default;
+}
+
+.segment:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.segment:focus-visible {
+  outline: 2px solid var(--orange);
+  outline-offset: -4px;
+}
+
+/* ---------- Comparison summary ---------- */
+.summary {
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  line-height: 1.45;
+  color: var(--text);
+}
+
+.summary p {
+  margin: 0 0 10px;
+}
+
+.summary p:last-child {
+  margin-bottom: 0;
+}
+
+.summary-tag {
+  display: block;
+  margin-bottom: 2px;
+  font-family: var(--font-display);
+  font-size: 0.62rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--orange);
+}
+
+/* location names in the summary: hovering one highlights its lines on the map */
+.summary-loc {
+  font-weight: 600;
+  color: var(--navy);
+  border-bottom: 1px dashed currentColor;
+  cursor: default;
+}
+
+#summary-panel {
+  flex-shrink: 0; /* keep all locations visible, the sidebar scrolls instead */
+}
+
+#summary-panel[hidden] {
+  display: none;
+}

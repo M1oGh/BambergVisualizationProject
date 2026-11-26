@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg-deep: #ebeeec;
+  --color-panel: #f4f4f5;
+  --color-panel-raised: #f4f4f5;
+  --color-line: #000000;
+  --color-blue: #0066b3;
+  --color-text-muted: #57595c;
+  --color-red-accent: #ed1c24;
+  --color-accent-hover: #d37427;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}

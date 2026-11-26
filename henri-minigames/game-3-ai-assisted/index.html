@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Bamberg Cartogram Creator</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="stylesheets/style.css" />
+</head>
+<body>
+
+
+<div class="app">
+  <aside class="sidebar">
+    <header class="sidebar-header">
+      <span class="eyebrow">
+        <button type="button" class="eyebrow-btn" id="home-btn">Hub</button>
+        <span class="eyebrow-path">/ Cartogram Creator</span>
+      </span>
+      <p id="user-name-txt">--</p>
+      <h2>POI Count Estimation</h2>
+      <p class="lede" id="lede">Choose a category of places and a difficulty, then resize the areas to make them reflect the number of places each one holds.</p>
+      <!-- the scoring rule in player terms: target share ∝ √count, factor floored at 0.2 (REAL_DATA_SCALINGS.sqrt) -->
+      <p class="lede lede-note"><strong>How sizes are judged:</strong> an area's place count
+        decides its size, softened by a square root: an area with 4&times; the places of another ends up
+        2&times; as big, not 4&times;. The original size of an area doesn't matter, but no area shrinks below a fifth of it.</p>
+    </header>
+
+    <!-- The hex-grid view is parked for now: its code stays, but nothing lets the player switch to it. -->
+    <div hidden>
+      <input type="checkbox" id="areas-toggle" checked disabled autocomplete="off" />
+      <span id="view-label">View: city areas</span>
+    </div>
+
+    <section class="card card-orange" id="category-panel" hidden>
+      <p class="panel-title">Choose a category</p>
+      <p class="readout-muted card-hint">Pick the kind of places you want to judge, then press Next.</p>
+      <div class="category-list" id="category-menu" role="radiogroup" aria-label="Category"></div>
+    </section>
+
+    <section class="card card-orange" id="difficulty-panel" hidden>
+      <p class="panel-title">Choose a difficulty</p>
+      <p class="readout-muted card-hint">Each difficulty is scored and compared with the guesses of other players on its own.</p>
+      <div class="category-list" id="difficulty-menu" role="radiogroup" aria-label="Difficulty"></div>
+      <button type="button" class="btn btn-ghost btn-block btn-spaced" id="difficulty-back-btn">Change category</button>
+    </section>
+
+    <section class="card card-blue" id="area-panel" hidden>
+      <p class="panel-title" id="area-title">Resize areas</p>
+      <p class="readout-muted card-hint" id="area-hint">Click an area to change its size until the proportions feel right for the number of bars, pubs and restaurants. The orange-tinted area is a typical one; hover it to see its POI count.</p>
+      <div class="segmented" role="group" aria-label="Click mode">
+        <button type="button" class="btn segment is-active" data-mode="enlarge">Enlarge</button>
+        <button type="button" class="btn segment" data-mode="shrink">Shrink</button>
+        <button type="button" class="btn segment" data-mode="keep" id="keep-btn" hidden>Keep</button>
+      </div>
+      <button type="button" class="btn btn-ghost btn-block" id="area-reset-btn">Reset sizes</button>
+      <!-- TEMPORARY debugging aid, quiz rounds only and only with ?debug in the URL: remove together with debugRandomQuiz and debugRound -->
+      <button type="button" class="btn btn-ghost btn-block btn-spaced" id="debug-random-btn" title="Random answers, not saved" hidden>Debug: random</button>
+      <button type="button" class="btn btn-ghost btn-block btn-spaced" id="change-category-btn">Change category</button>
+    </section>
+
+    <!-- Fold-out info for the playing stage: put the text into #info-text. -->
+    <section class="card card-orange info-card" id="info-panel" hidden>
+      <details class="info-fold">
+        <summary>
+          <span class="panel-title">How To Play</span>
+          <svg class="info-chevron" viewBox="0 0 12 8" width="14" height="10" aria-hidden="true"><path d="M1 1.5 L6 6.5 L11 1.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </summary>
+        <div class="info-text" id="info-text">
+          <p>In a cartogram, the size of each area is changed to be proportional to a chosen variable, here the number of Points of Interest (POIs) in a category. An area holding 10% of all POIs should take up about 10% of the map.<br>
+          <b>Your task:</b> click areas to enlarge or shrink them until the map reflects how you think the POIs are distributed across Bamberg. Only the sizes relative to each other matter, since the map’s total size stays the same. <br>
+          The POI count per area is calculated as the square-root of the real value to keep the busiest areas from dominating the entire map.
+          </p>
+        </div>
+      </details>
+    </section>
+
+    <!-- How close the guess came to the real data (sqrt warp), shown first after Finish -->
+    <section class="card card-orange" id="score-panel" hidden>
+      <p class="panel-title">Your score</p>
+      <div class="score-head">
+        <span class="score-value" id="score-value">--</span><span class="score-max" id="score-max">/ 100</span>
+      </div>
+      <div class="score-meter" aria-hidden="true"><div class="score-fill" id="score-fill"></div></div>
+      <p class="score-scale"><span id="score-scale-min">0 = no better than leaving the map as it was</span><span id="score-scale-max">100 = matches the real data</span></p>
+      <ul class="score-facts" id="score-facts"></ul>
+    </section>
+
+    <section class="card card-orange" id="results-panel" hidden>
+      <p class="panel-title">Compare views</p>
+      <p id="save-status" class="save-status" role="status"></p>
+      <p class="readout-muted card-hint">Your answer is final. Switch between the views; the map morphs from one to the next.</p>
+      <div class="view-choices" role="group" aria-label="Result view">
+        <button type="button" class="btn choice is-active" aria-pressed="true" data-result-view="guess">Your guess</button>
+        <button type="button" class="btn choice" aria-pressed="false" data-result-view="unwarped">Unwarped map</button>
+        <button type="button" class="btn choice" aria-pressed="false" data-result-view="real">Real data</button>
+        <!-- scaling of the real-data warp, attached below its button while that view is shown -->
+        <div class="real-mode" id="real-mode-row" hidden>
+          <span class="real-mode-label">Scale by</span>
+          <div class="segmented" role="group" aria-label="Real data scaling">
+            <button type="button" class="btn segment" aria-pressed="false" data-real-mode="smooth" title="Target size is half the POI share and half the original area share: gentle">Smooth</button>
+            <button type="button" class="btn segment" aria-pressed="false" data-real-mode="log" title="Area follows the log of the plain POI count, ignoring the original area sizes. Empty areas count as half a POI and never shrink below 20%">Log</button>
+            <button type="button" class="btn segment is-active" aria-pressed="true" data-real-mode="sqrt" title="Area follows the square root of the plain POI count, ignoring the original area sizes. Empty areas count as a quarter of a POI and never shrink below 20%">Sqrt</button>
+          </div>
+        </div>
+        <button type="button" class="btn choice" aria-pressed="false" data-result-view="perfect" title="The best map possible in this difficulty, the one that scores 100">Perfect score</button>
+        <button type="button" class="btn choice" aria-pressed="false" data-result-view="average" disabled>Average of all guesses</button>
+        <p class="readout-muted card-hint" id="crowd-note" hidden></p>
+      </div>
+    </section>
+
+    <!-- Plain-language facts about the real data, so the warp has a frame before anyone hovers -->
+    <section class="card card-blue" id="summary-panel" hidden>
+      <p class="panel-title">In numbers</p>
+      <div class="summary" id="summary-text"></div>
+    </section>
+
+    <div class="sidebar-actions" id="sidebar-actions">
+      <p id="finish-status" class="finish-status" aria-live="polite"></p>
+      <button id="primary-btn" class="btn btn-primary">Play</button>
+    </div>
+  </aside>
+
+  <div class="map-wrapper">
+    <div id="map"></div>
+    <div id="view-badge" class="view-badge" hidden></div>
+    <div id="minimap" class="minimap" hidden aria-label="Overview map of the unwarped city areas"><div class="minimap-map"></div></div>
+    <div id="spread-legend" class="spread-legend" hidden title="Agreement between users: robust SD (IQR / 1.349) of the sizes they gave"></div>
+    <div id="boxplot" class="boxplot" hidden>
+      <div class="boxplot-title"></div>
+      <svg viewBox="0 0 190 124" role="img" aria-label="Box plot of all guesses' resize factors for the hovered area"></svg>
+      <div class="boxplot-note"></div>
+    </div>
+    <div class="map-controls">
+      <button id="reset_bt" class="btn btn-map" title="Reset zoom">Reset zoom</button>
+      <button id="overlay-toggle" class="btn btn-map is-active" aria-pressed="true" title="Show or hide the area outlines">Area outlines</button>
+      <button id="places-toggle" class="btn btn-map" aria-pressed="false" title="Show the places of this category, moved along with the warp" hidden>Places</button>
+    </div>
+  </div>
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://unpkg.com/h3-js@4/dist/h3-js.umd.js"></script>
+<script type="module" src="dist/main.js"></script>
+</body>
+</html>
