@@ -254,7 +254,9 @@ async function loadAreaSource(): Promise<void> {
   const res = await fetch("city_areas.geojson");
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   const text = await res.text();
-  areaDatasetHash = await sha256Hex(text);
+  // Hashed with Unix line endings: git checks the file out with CRLF on some Windows setups, and the dataset id must
+  // be the same on every machine, or the averages find no comparable guesses (see backend g3_modes.dataset_sha256).
+  areaDatasetHash = await sha256Hex(text.replace(/\r\n/g, "\n"));
   areaSource = createAreaGridSource(JSON.parse(text));
   areaBounds = L.latLngBounds(areaSource.cells.flatMap((c) => c.corners));
 }

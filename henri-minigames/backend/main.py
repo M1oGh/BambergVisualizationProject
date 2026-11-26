@@ -11,6 +11,8 @@ from pydantic import BaseModel
 from fastapi import HTTPException
 import os
 import shutil
+
+import g3_modes  # game 3 dataset id (line-ending independent hash of city_areas.geojson)
 DB_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "test.db")
 # Bundled guesses of earlier players (tracked in git). test.db is the local, untracked working copy.
 SEED_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "seed.db")
@@ -145,6 +147,14 @@ async def lifespan(app: FastAPI):
         if "tags" not in params:
             params["tags"] = LEGACY_TAGS
             conn.execute("UPDATE g3_submissions SET params = ? WHERE submission_id = ?", (json.dumps(params), row["submission_id"]))
+    # Guesses saved from a CRLF checkout carry the hash of that CRLF file as dataset id; the game now hashes the file
+    # with Unix line endings, so move them to that id (otherwise /g3_average finds none of them on other machines).
+    if os.path.exists(g3_modes.GEOJSON_PATH):
+        conn.execute(
+            "UPDATE g3_submissions SET params = json_set(params, '$.dataset_sha256', ?) "
+            "WHERE json_extract(params, '$.dataset_sha256') = ?",
+            (g3_modes.dataset_sha256(), g3_modes.dataset_sha256_crlf()),
+        )
     conn.commit()
     conn.close()
     yield

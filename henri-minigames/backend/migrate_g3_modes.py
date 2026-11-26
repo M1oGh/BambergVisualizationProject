@@ -3,23 +3,30 @@ copies every one into the two other difficulty modes so each mode has the same c
 
     python migrate_g3_modes.py            # migrate and copy (safe to run again: done work is skipped)
     python migrate_g3_modes.py --dry-run  # only report what would change
+    python migrate_g3_modes.py --db seed.db  # the same for another database file in this folder
 
-What it does, per real submission (fake ones come from fake_g3_data.py instead):
+First, for every submission (fake ones too):
+- Dataset id: guesses saved from a Windows checkout with CRLF line endings carry the hash of that CRLF file; it is
+  replaced by the line-ending independent id the game uses now (g3_modes.dataset_sha256).
+
+Then, per real submission (fake ones come from fake_g3_data.py instead):
 - Old click size: submissions saved before Basic/Hard used 1.75 levels per click (or before modes existed at all,
   which were Hard) are snapped onto today's click grid. The original levels are kept in params["migrated"].
 - Old category signature: the tag list is replaced by the current one (e.g. Tourism gained its filters); the old list
   is kept in params["tags_before"].
-- Other modes (only submissions saved before COPY_BEFORE): one copy per missing mode, made from the centred levels exactly like the game derives a mode's perfect
-  map (g3_modes.snap_to_mode). Copies carry params["derived_from"] = source submission id.
+- Other modes (only submissions saved before COPY_BEFORE): one copy per missing mode, made from the centred levels
+  exactly like the game derives a mode's perfect map (g3_modes.snap_to_mode). Copies carry params["derived_from"] = source submission id.
 Submissions where every area has the same level carry no information (the game no longer saves them) and are skipped.
 """
 import argparse
 import json
+import os
 import sqlite3
 from datetime import date
 
-from g3_modes import MODES, STEP, centred, clicks_for, load_area_sizes, load_category_signatures, mode_params, snap_to_mode
-from fake_g3_data import DB_PATH, PREFIX
+from g3_modes import (MODES, STEP, centred, clicks_for, dataset_sha256, dataset_sha256_crlf, load_area_sizes,
+                      load_category_signatures, mode_params, snap_to_mode)
+from fake_g3_data import DB_PATH, HERE, PREFIX
 
 # Only submissions saved before this date are copied into other modes: the copies were a one-off to fill the modes
 # with the early guesses, later plays should only count in the mode they were played in.
@@ -36,14 +43,20 @@ def write_units(con: sqlite3.Connection, submission_id: int, levels: dict[str, f
     )
 
 
-def migrate(dry_run: bool) -> None:
+def migrate(dry_run: bool, db_path: str = DB_PATH) -> None:
     """Runs the migration and the copies in one transaction and prints a summary."""
     sizes = load_area_sizes()
     signatures = load_category_signatures()
-    con = sqlite3.connect(DB_PATH)
+    con = sqlite3.connect(db_path)
     con.row_factory = sqlite3.Row
-    stats = {"click size": 0, "tags": 0, "copies": 0, "skipped (untouched)": 0}
+    stats = {"dataset id": 0, "click size": 0, "tags": 0, "copies": 0, "skipped (untouched)": 0}
     with con:
+        # line-ending independent dataset id for every submission (also the fake ones and earlier copies)
+        stats["dataset id"] = con.execute(
+            "UPDATE g3_submissions SET params = json_set(params, '$.dataset_sha256', ?) "
+            "WHERE json_extract(params, '$.dataset_sha256') = ?",
+            (dataset_sha256(), dataset_sha256_crlf()),
+        ).rowcount
         sources = con.execute(
             """
             SELECT s.* FROM g3_submissions s JOIN users u ON u.user_id = s.user_id
@@ -118,4 +131,6 @@ def migrate(dry_run: bool) -> None:
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--dry-run", action="store_true", help="only report what would change")
-    migrate(parser.parse_args().dry_run)
+    parser.add_argument("--db", default=DB_PATH, help="database file (default test.db; relative names are in this folder)")
+    args = parser.parse_args()
+    migrate(args.dry_run, os.path.join(HERE, args.db))

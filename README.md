@@ -2,6 +2,8 @@
 
 Map data copyrighted OpenStreetMap contributors and available from https://www.openstreetmap.org
 
+For evaluation, a single snapshot with no commit history is made public.
+
 ## How to play
 
 You don't need to install anything yourself, only an internet connection on the first start.
@@ -25,4 +27,5 @@ that come bundled with the download.
 - **A game shows an error:** the files in the `logs` folder say what happened. Please send them to us.
 - **Start from scratch:** delete `henri-minigames/backend/test.db` to remove your own guesses (the bundled ones come
   back on the next start), or delete the hidden `.venv` folder to reinstall the packages.
+
 

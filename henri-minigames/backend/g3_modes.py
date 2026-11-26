@@ -3,6 +3,7 @@ defines them, snapping guesses onto a mode's click grid, the current category si
 
 Keep MODES in sync with game-3-ai-assisted/scripts/modes.ts and snap_to_mode with perfectLevels there.
 """
+import hashlib
 import json
 import math
 import os
@@ -20,6 +21,17 @@ MODES = {
     "basic": {"min_level": 0, "max_level": MAX_LEVEL, "levels_per_click": MAX_LEVEL / 4, "quiz": False},
     "hard": {"min_level": -MAX_LEVEL, "max_level": MAX_LEVEL, "levels_per_click": MAX_LEVEL / 4, "quiz": False},
 }
+
+
+def dataset_sha256() -> str:
+    """The dataset id the game saves with every guess: SHA-256 of city_areas.geojson with Unix line endings, as
+    loadAreaSource in main.ts computes it (so a CRLF checkout on Windows gives the same id as everywhere else)."""
+    return hashlib.sha256(open(GEOJSON_PATH, "rb").read().replace(b"\r\n", b"\n")).hexdigest()
+
+
+def dataset_sha256_crlf() -> str:
+    """The id older guesses got from a CRLF checkout, before the game normalised line endings (see migrate_g3_modes)."""
+    return hashlib.sha256(open(GEOJSON_PATH, "rb").read().replace(b"\r\n", b"\n").replace(b"\n", b"\r\n")).hexdigest()
 
 
 def js_round(x: float) -> float:

@@ -18,7 +18,6 @@ contrarian or random, and a few single answers are wild outliers. Every mode get
 mode's click grid.
 """
 import argparse
-import hashlib
 import json
 import math
 import os
@@ -29,7 +28,8 @@ from datetime import datetime, timedelta
 from shapely.geometry import shape
 
 from fake_h1_data import fake_user_ids
-from g3_modes import GEOJSON_PATH, MAX_LEVEL, MODES, STEP, centred, clicks_for, load_category_signatures, mode_params, snap_to_mode
+from g3_modes import (GEOJSON_PATH, MAX_LEVEL, MODES, STEP, centred, clicks_for, dataset_sha256, load_category_signatures,
+                      mode_params, snap_to_mode)
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DB_PATH = os.path.join(HERE, "test.db")
@@ -127,7 +127,7 @@ def create(n_users: int) -> None:
     sizes = {a["id"]: a["area_km2"] for a in areas}
     categories = load_category_signatures()
     assert set(categories) == set(CATEGORY_MODEL), (sorted(categories), sorted(CATEGORY_MODEL))
-    dataset_hash = hashlib.sha256(open(GEOJSON_PATH, "rb").read()).hexdigest()  # the browser hashes the same bytes
+    dataset_hash = dataset_sha256()  # the same id the game computes
     con = sqlite3.connect(DB_PATH)
     con.execute("PRAGMA foreign_keys = ON")
     existing = con.execute(
